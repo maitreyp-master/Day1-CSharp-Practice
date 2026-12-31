@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="TextFile1.txt" />
+  </Folder>
+  <Project Path="Calculator/Calculator.csproj" Id="1382938c-5f15-443b-98bd-549b48acf927" />
+  <Project Path="GradeFinder/GradeFinder.csproj" Id="86a1f65f-4619-4436-945d-72155ce0602f" />
+  <Project Path="NumberGuessingGame/NumberGuessingGame.csproj" Id="dcf9a5f6-e6de-451f-8d24-2c5b05beb649" />
+</Solution>
